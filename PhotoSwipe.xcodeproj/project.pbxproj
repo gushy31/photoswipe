@@ -187,7 +187,7 @@
 
 /* Begin XCBuildConfiguration section */
 		FF0000010000000000000002 /* Debug */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
@@ -209,7 +209,7 @@
 			name = Debug;
 		};
 		FF0000010000000000000003 /* Release */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
@@ -227,7 +227,7 @@
 			name = Release;
 		};
 		FF0000010000000000000005 /* Debug */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -249,7 +249,7 @@
 			name = Debug;
 		};
 		FF0000010000000000000006 /* Release */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -274,7 +274,7 @@
 
 /* Begin XCConfigurationList section */
 		FF0000010000000000000001 /* Build configuration list for PBXProject "PhotoSwipe" */ = {
-			isa = PBXConfigurationList;
+			isa = XCConfigurationList;
 			buildConfigurations = (
 				FF0000010000000000000002 /* Debug */,
 				FF0000010000000000000003 /* Release */,
@@ -283,7 +283,7 @@
 			defaultConfigurationName = Release;
 		};
 		FF0000010000000000000004 /* Build configuration list for PBXNativeTarget "PhotoSwipe" */ = {
-			isa = PBXConfigurationList;
+			isa = XCConfigurationList;
 			buildConfigurations = (
 				FF0000010000000000000005 /* Debug */,
 				FF0000010000000000000006 /* Release */,
