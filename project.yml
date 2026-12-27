@@ -1,0 +1,21 @@
+name: PhotoSwipe
+options:
+  bundleIdPrefix: com.koyi
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PhotoSwipe:
+    type: application
+    platform: iOS
+    sources:
+      - path: PhotoSwipe
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.koyi.PhotoSwipe
+        INFOPLIST_FILE: PhotoSwipe/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor

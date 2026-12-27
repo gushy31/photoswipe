@@ -1,0 +1,297 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BB0000010000000000000001 /* PhotoSwipeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000001 /* PhotoSwipeApp.swift */; };
+		BB0000010000000000000002 /* PhotoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000002 /* PhotoItem.swift */; };
+		BB0000010000000000000003 /* PhotoLibraryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000003 /* PhotoLibraryManager.swift */; };
+		BB0000010000000000000004 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000004 /* ContentView.swift */; };
+		BB0000010000000000000005 /* SwipeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000005 /* SwipeCardView.swift */; };
+		BB0000010000000000000006 /* PhotoDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000006 /* PhotoDetailSheet.swift */; };
+		BB0000010000000000000007 /* TrashReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000007 /* TrashReviewView.swift */; };
+		BB0000010000000000000008 /* StatsAndFilterSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000008 /* StatsAndFilterSheet.swift */; };
+		BB0000010000000000000009 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000009 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA0000010000000000000001 /* PhotoSwipeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSwipeApp.swift; sourceTree = "<group>"; };
+		AA0000010000000000000002 /* PhotoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoItem.swift; sourceTree = "<group>"; };
+		AA0000010000000000000003 /* PhotoLibraryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibraryManager.swift; sourceTree = "<group>"; };
+		AA0000010000000000000004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000005 /* SwipeCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeCardView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000006 /* PhotoDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoDetailSheet.swift; sourceTree = "<group>"; };
+		AA0000010000000000000007 /* TrashReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrashReviewView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000008 /* StatsAndFilterSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsAndFilterSheet.swift; sourceTree = "<group>"; };
+		AA0000010000000000000009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA000001000000000000000A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA000001000000000000000B /* PhotoSwipe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhotoSwipe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DD0000010000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CC0000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				CC0000010000000000000002 /* PhotoSwipe */,
+				CC0000010000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CC0000010000000000000002 /* PhotoSwipe */ = {
+			isa = PBXGroup;
+			children = (
+				CC0000010000000000000004 /* App */,
+				CC0000010000000000000005 /* Models */,
+				CC0000010000000000000006 /* Services */,
+				CC0000010000000000000007 /* Views */,
+				AA0000010000000000000009 /* Assets.xcassets */,
+				AA000001000000000000000A /* Info.plist */,
+			);
+			path = PhotoSwipe;
+			sourceTree = "<group>";
+		};
+		CC0000010000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA000001000000000000000B /* PhotoSwipe.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CC0000010000000000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000010000000000000001 /* PhotoSwipeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CC0000010000000000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000010000000000000002 /* PhotoItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CC0000010000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000010000000000000003 /* PhotoLibraryManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CC0000010000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000010000000000000004 /* ContentView.swift */,
+				AA0000010000000000000005 /* SwipeCardView.swift */,
+				AA0000010000000000000006 /* PhotoDetailSheet.swift */,
+				AA0000010000000000000007 /* TrashReviewView.swift */,
+				AA0000010000000000000008 /* StatsAndFilterSheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DD0000010000000000000001 /* PhotoSwipe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF0000010000000000000004 /* Build configuration list for PBXNativeTarget "PhotoSwipe" */;
+			buildPhases = (
+				DD0000010000000000000002 /* Sources */,
+				DD0000010000000000000003 /* Frameworks */,
+				DD0000010000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PhotoSwipe;
+			productName = PhotoSwipe;
+			productReference = AA000001000000000000000B /* PhotoSwipe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EE0000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = FF0000010000000000000001 /* Build configuration list for PBXProject "PhotoSwipe" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CC0000010000000000000001;
+			productRefGroup = CC0000010000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DD0000010000000000000001 /* PhotoSwipe */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DD0000010000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB0000010000000000000009 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DD0000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB0000010000000000000001 /* PhotoSwipeApp.swift in Sources */,
+				BB0000010000000000000002 /* PhotoItem.swift in Sources */,
+				BB0000010000000000000003 /* PhotoLibraryManager.swift in Sources */,
+				BB0000010000000000000004 /* ContentView.swift in Sources */,
+				BB0000010000000000000005 /* SwipeCardView.swift in Sources */,
+				BB0000010000000000000006 /* PhotoDetailSheet.swift in Sources */,
+				BB0000010000000000000007 /* TrashReviewView.swift in Sources */,
+				BB0000010000000000000008 /* StatsAndFilterSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		FF0000010000000000000002 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FF0000010000000000000003 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FF0000010000000000000005 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PhotoSwipe/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.koyi.PhotoSwipe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FF0000010000000000000006 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PhotoSwipe/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.koyi.PhotoSwipe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF0000010000000000000001 /* Build configuration list for PBXProject "PhotoSwipe" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				FF0000010000000000000002 /* Debug */,
+				FF0000010000000000000003 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF0000010000000000000004 /* Build configuration list for PBXNativeTarget "PhotoSwipe" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				FF0000010000000000000005 /* Debug */,
+				FF0000010000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EE0000010000000000000001 /* Project object */;
+}
